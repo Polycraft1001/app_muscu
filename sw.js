@@ -1,6 +1,6 @@
 // Service worker : l'app fonctionne hors ligne (sous-sol de la salle 😉)
 // Change le numéro de version à chaque mise à jour importante.
-const CACHE = 'muscu-v1';
+const CACHE = 'muscu-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', e => {
